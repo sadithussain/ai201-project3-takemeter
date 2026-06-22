@@ -1,0 +1,13 @@
+{
+  "baseline_accuracy": 0.6,
+  "finetuned_accuracy": 0.6333,
+  "improvement": 0.0333,
+  "test_set_size": 30,
+  "label_map": {
+    "theorycrafting_analysis": 0,
+    "balance_complaint": 1,
+    "advice_request": 2,
+    "general_discussion": 3
+  },
+  "model": "distilbert-base-uncased"
+}
